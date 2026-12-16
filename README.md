@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Verkkokauppa Product API](#verkkokauppa-product-api) | `/v2/verkkokauppa/product` | 1 | One product on verkkokauppa.com. query is the full product URL. Prices stay in EUR. Sony WH-1000XM6 is 339 EUR, displayed 339,00, brand Sony, sku 986497, availability in stock. |
-| [Verkkokauppa Search API](#verkkokauppa-search-api) | `/v2/verkkokauppa/search` | 1 | Search verkkokauppa.com. query is a keyword such as sony, or a full search URL. Prices stay in EUR. |
+| [Verkkokauppa Product API](#verkkokauppa-product-api) | `/v2/verkkokauppa/product` | 100 | One product on verkkokauppa.com. query is the full product URL. Prices stay in EUR. Sony WH-1000XM6 is 339 EUR, displayed 339,00, brand Sony, sku 986497, availability in stock. |
+| [Verkkokauppa Search API](#verkkokauppa-search-api) | `/v2/verkkokauppa/search` | 100 | Search verkkokauppa.com. query is a keyword such as sony, or a full search URL. Prices stay in EUR. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One product on verkkokauppa.com. query is the full product URL. Prices stay in EUR. Sony WH-1000XM6 is 339 EUR, displayed 339,00, brand Sony, sku 986497, availability in stock.
 
-`GET | POST https://api.piloterr.com/v2/verkkokauppa/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/verkkokauppa/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -162,7 +162,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search verkkokauppa.com. query is a keyword such as sony, or a full search URL. Prices stay in EUR.
 
-`GET | POST https://api.piloterr.com/v2/verkkokauppa/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/verkkokauppa/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -341,7 +341,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/verkkokauppa/product` **1**, `/v2/verkkokauppa/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/verkkokauppa/product` **100**, `/v2/verkkokauppa/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Verkkokauppa API return?
 
